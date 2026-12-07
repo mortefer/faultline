@@ -1,0 +1,37 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# Gradle / Kotlin / Android
+.gradle/
+.kotlin/
+build/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+
+# Safety net: capture data belongs in the research archive (../vnci-android), never here
+captures/
+*.pcap
+*.pcapng
+*keys.log
+*_tls_keys*
+messages.jsonl
+timeline_*.txt
+PDUAPI_*.log
+
+# CLI wire logs (may contain module serials)
+logs/
+
+# Fault descriptions scraped from the Ross-Tech wiki ("All rights reserved"): owner's local copy only,
+# bundled into local builds by app/build.gradle.kts. Never commit, never publish an APK built with it.
+errors/

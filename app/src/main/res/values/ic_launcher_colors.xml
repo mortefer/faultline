@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Launcher icon: OBD-II socket with a signal trace, navy on pale blue -->
+    <color name="ic_launcher_background">#D6E0EC</color>
+    <color name="ic_launcher_foreground">#1D3550</color>
+</resources>
